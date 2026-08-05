@@ -1,1 +1,2 @@
+- [Guidelines](guidelines)
 - [Cheats](cheats)
