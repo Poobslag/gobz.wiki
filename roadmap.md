@@ -27,9 +27,11 @@ _(4 months; April 2027?)_
 
 Replace clicking through menus with controlling a guy. Run around in a world and talk to goblins. A real time battle system with a little push-your-luck to it. Kill as many enemies as you can, but don't be too reckless.
 
-Main game should be complete from tutorial to credits.
-
 Create steam store page with placeholder capsule art.
+
+Pitch to indie studios.
+
+Main game should be complete from tutorial to credits.
 
 ## Milestone 5: Local multiplayer, First Beta
 
