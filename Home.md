@@ -1,2 +1,3 @@
 - [Guidelines](guidelines)
+- [Release process](release-process)
 - [Cheats](cheats)
