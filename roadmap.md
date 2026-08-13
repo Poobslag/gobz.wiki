@@ -23,7 +23,7 @@ Show the scale of the armies -- render trillions of goblins. Goblin storylines y
 
 ## Milestone 4: First Alpha
 
-_(4 months; April 2026?)_
+_(4 months; April 2027?)_
 
 Replace clicking through menus with controlling a guy. Run around in a world and talk to goblins. A real time battle system with a little push-your-luck to it. Kill as many enemies as you can, but don't be too reckless.
 
@@ -33,12 +33,12 @@ Create steam store page with placeholder capsule art.
 
 ## Milestone 5: Local multiplayer, First Beta
 
-_(4 months; August 2026?)_
+_(4 months; August 2027?)_
 
 Play with 2-4 friends. Everyone has their own army and you can battle enemies, or battle each other. Customizable difficulties, replay, prestige mode, speedruns, special challenges, achievements. Things to keep the gameplay compelling after 10, 100, 1,000 hours.
 
 ## Milestone 6: Steam release
 
-_(1 month; September 2026?)_
+_(1 month; September 2027?)_
 
 Bugfixes, refactoring, performance improvements. Building/interacting with community, adding requested 'nice to have' features.
