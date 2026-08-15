@@ -15,11 +15,11 @@ _(2 months; Aug - Oct 2026?)_
 
 Boss fights, knowledge checkpoints. Haggling. Equipment. Push-your-luck. Scouting. Uncertainty. Other things to do with your goblins -- healing? Training? Can you offload recruitment duties to them? Basic flat graphics for goblins, health bars and UI indicators for legibility. Share with a broader group of friends.
 
-## Milestone 3: Prototype scale and charm
+## Milestone 3: Prototype visuals, scale and charm
 
 _(2 months; Dec 2026?)_
 
-Show the scale of the armies -- render trillions of goblins. Goblin storylines you're invested in -- they introduce themselves, some of them ask to be put in battles or kept out of battles. 12 personality archetypes. Goblins with unique lines.
+Show the scale of the armies -- render trillions of goblins. Functional and ugly HP bars, meters, animations. You can tell stuff like 'you lost a third of your goblins' visually, without reading a log file. Goblin storylines you're invested in -- they introduce themselves, some of them ask to be put in battles or kept out of battles. 12 personality archetypes. Goblins with unique lines.
 
 ## Milestone 4: First Alpha
 
