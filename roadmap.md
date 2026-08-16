@@ -21,6 +21,8 @@ _(2 months; Dec 2026?)_
 
 Show the scale of the armies -- render trillions of goblins. Functional and ugly HP bars, meters, animations. You can tell stuff like 'you lost a third of your goblins' visually, without reading a log file. Goblin storylines you're invested in -- they introduce themselves, some of them ask to be put in battles or kept out of battles. 12 personality archetypes. Goblins with unique lines.
 
+Ending, metagame. Fake players (goblins) can play the game like a player, click buttons, make choices. For now, that means another mouse cursor.
+
 ## Milestone 4: First Alpha
 
 _(4 months; Apr 2027?)_
