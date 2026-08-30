@@ -13,7 +13,7 @@ Fight in dungeons, earn gold, buy guys, fight in bigger dungeons. Rock paper sci
 
 _(2 months; Aug - Oct 2026?)_
 
-Boss fights, knowledge checkpoints. Haggling. Equipment. Push-your-luck. Scouting. Uncertainty. Other things to do with your goblins -- healing? Training? Can you offload recruitment duties to them? Basic flat graphics for goblins, health bars and UI indicators for legibility. Share with a broader group of friends.
+Boss fights, knowledge checkpoints. Haggling. Equipment. Push-your-luck. Scouting. Uncertainty. Other things to do with your goblins -- healing? Training? Can you offload recruitment duties to them? Share with a broader group of friends.
 
 ## Milestone 3: Prototype visuals, scale and charm
 
