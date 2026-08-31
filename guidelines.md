@@ -122,10 +122,6 @@ Avoid the `:=` type operator unless the type is on the same line.
 
 #### Comments
 
-All public classes, fields and functions with a non-trivial description are documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.compute_score(level_stats: Dictionary)` would warrant a comment, but a `Score.add_score(score_delta: int)` function would not.
-
-If a method includes any non-trivial parameters or return values, then all parameters/return values are documented as well.
-
 Comments follow Godot 4.0's [documentation comment syntax](https://docs.godotengine.org/en/latest/tutorials/scripting/gdscript/gdscript_documentation_comments.html#gdscript-documentation-comments), prefixing each line with a double hash symbol `##`. Comments use Godot's BBCode annotations for linking things like methods and member variables.
 
 Method and class comments are written in third person present tense, like `Removes the last character from a String`, not `Remove the last character...` or `Will remove the last character...`
