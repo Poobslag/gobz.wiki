@@ -74,16 +74,17 @@ A [delinter shell script](https://github.com/Poobslag/monster-connect/blob/main/
 14. private @onready variables
 ```
 ```
-15. optional built-in virtual _init method
-16. optional built-in virtual _enter_tree method
-17. built-in virtual _ready method
-18. remaining built-in virtual methods
-19. public methods
-20. private methods
-21. private signal receiver methods
-22. public static methods
-23. private static methods
-24. subclasses
+15. optional built-in virtual _static_init method
+16. optional built-in virtual _init method
+17. optional built-in virtual _enter_tree method
+18. built-in virtual _ready method
+19. remaining built-in virtual methods
+20. public methods
+21. private methods
+22. private signal receiver methods
+23. public static methods
+24. private static methods
+25. subclasses
 ```
 
 Some of these code ordering rules can be verified by running this series of [intellij code style regexes](uploads/80ee043a2260cc34c466cd6be0a20d0d/intellij-code-style-regexes.txt).
