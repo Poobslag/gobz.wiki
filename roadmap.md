@@ -23,19 +23,23 @@ Show the scale of the armies -- render trillions of goblins. Functional and ugly
 
 Ending, metagame. Fake players (goblins) can play the game like a player, click buttons, make choices. For now, that means another mouse cursor.
 
-## Milestone 4: Greyboxed Vertical Slice
+## Milestone 4: Vertical Slice
 
-_(2 months; Feb 2027?)_
+_(2 months; Mar 2027?)_
+
+### Greyboxed Vertical Slice
 
 Replace clicking through menus with controlling a guy. Run around in a world and talk to goblins. A real time battle system with a little push-your-luck to it. Kill as many enemies as you can, but don't be too reckless. Greyboxing, standard kenney/itch assets. Placeholder music.
 
-Pitch to indie studios.
+### 30 second demo
+
+Visual vertical slice which looks and sounds like the final game. Real music. 30 second gameplay trailer. Publish demo on Steam.
 
 ## Milestone 5: First Alpha
 
-_(4 months; Jun 2027?)_
+_(4 months; Jul 2027?)_
 
-Visual vertical slice which looks and sounds like the final game. Real music. 30 second gameplay trailer.
+Pitch to indie studios.
 
 Publish steam store page with placeholder capsule art, 30 second gameplay trailer. Launch demo.
 
@@ -43,12 +47,12 @@ Main game should be complete from tutorial to credits.
 
 ## Milestone 6: Local multiplayer, First Beta
 
-_(4 months; Oct 2027?)_
+_(4 months; Nov 2027?)_
 
 Play with 2-4 friends. Everyone has their own army and you can battle enemies, or battle each other. Customizable difficulties, replay, prestige mode, speedruns, special challenges, achievements. Things to keep the gameplay compelling after 10, 100, 1,000 hours.
 
 ## Milestone 7: Steam release
 
-_(1 month; Nov 2027?)_
+_(1 month; Dec 2027?)_
 
 Bugfixes, refactoring, performance improvements. Building/interacting with community, adding requested 'nice to have' features.
