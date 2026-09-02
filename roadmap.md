@@ -35,9 +35,9 @@ Pitch to indie studios.
 
 _(4 months; Jun 2027?)_
 
-Visual vertical slice which looks and sounds like the final game. Real music.
+Visual vertical slice which looks and sounds like the final game. Real music. 30 second gameplay trailer.
 
-Create steam store page with placeholder capsule art.
+Publish steam store page with placeholder capsule art, 30 second gameplay trailer. Launch demo.
 
 Main game should be complete from tutorial to credits.
 
