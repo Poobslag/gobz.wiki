@@ -1,2 +1,2 @@
 # Refactoring backlog
-* Should 'gold' be an inventory item?
+* _(The refactoring backlog is empty! Hooray!)_
