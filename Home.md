@@ -1,5 +1,5 @@
 - [Guidelines](guidelines)
-- [Refactoring Backlog](refactoring-backlog)
+- [Refactoring backlog](refactoring-backlog)
 - [Release process](release-process)
 - [Roadmap](roadmap)
 - [Cheats](cheats)
