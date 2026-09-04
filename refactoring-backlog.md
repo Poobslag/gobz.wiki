@@ -1,2 +1,2 @@
 # Refactoring backlog
-* _(The refactoring backlog is empty! Hooray!)_
+* TestDungeonDirector and TestDungeonGenerator should use seeded RNG.
