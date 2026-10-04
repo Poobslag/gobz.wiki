@@ -6,3 +6,5 @@
 * If the "heal penalty" from get_heal_stats() is not used, we can simplify the design as it doesn't need a dictionary.
 * HomeBaseRecruitRow generates a bunch of recruits just to throw them away
 * Split out some folders for stuff like "home base party screen" or "dungeon data" or whatever. Anywhere where stuff seems too flat.
+* PlayerData has fields which refer to the PlayerData autoload singleton -- but we rely on non-singleton versions of PlayerData in some places. We should resolve this dissonance somehow (or I guess, acknowledge it)
+* There is a race condition with threaded saves in PlayerSave, which we may be able to work around -- for example, by converting the PlayerData a little piece at a time or something like that to avoid dropped frames?
